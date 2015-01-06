@@ -1,6 +1,6 @@
 * RESTful API 구축
-> findAll : 모든 list를 가져옴(GET pastelbook.com/memolist/rest/memo)
-> findByTitle : {title}로 검색함(GET pastelbook.com/memolist/rest/memo/search/{title})
+- findAll : 모든 list를 가져옴(GET pastelbook.com/memolist/rest/memo)
+- findByTitle : {title}로 검색함(GET pastelbook.com/memolist/rest/memo/search/{title})
 -- findById : {_id}로 검색함(GET pastelbook.com/memolist/rest/memo/{_id})
 -- create : 데이터 생성(POST pastelbook.com/memolist/rest/memo)
 -- update : {_id}에 해당하는 데이터 수정(PUT pastelbook.com/memolist/rest/memo/{_id})
