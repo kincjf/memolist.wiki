@@ -18,7 +18,7 @@
 
 
 * create, update에 대한 return parameter name : (_id, time, title, memoText, memoPicRawData)
->- [ ex > {"_id":6,"time":2000,"title":"initial4","memoText":null,"memoPicRawData":null} ,
-   자세한건 pb.rest.jaxrs.vo.MemoData.java 확인]
+> `[ ex > {"_id":6,"time":2000,"title":"initial4","memoText":null,"memoPicRawData":null} ,
+   자세한건 pb.rest.jaxrs.vo.MemoData.java 확인]`
 * create(POST), update(PUT) 실행시 request header에 (Content-Type : application/json)을 집어넣어 보낸다.
 * 테스트는 REST Client를 받아서 하면 좋음(Webstorm이나 eclipse plugin으로 있음)
